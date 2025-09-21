@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumer - DealDeck</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>DealDeck</span>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <h3>MENU</h3>
+                    <ul>
+                        <li><i class="fas fa-tachometer-alt"></i> Dashboard</li>
+                        <li><i class="fas fa-chart-bar"></i> Report</li>
+                        <li><i class="fas fa-box"></i> Products</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>FINANCIAL</h3>
+                    <ul>
+                        <li class="active"><i class="fas fa-users"></i> Consumer</li>
+                        <li><i class="fas fa-exchange-alt"></i> Transactions</li>
+                        <li><i class="fas fa-file-invoice"></i> Invoices</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>TOOLS</h3>
+                    <ul>
+                        <li><i class="fas fa-cog"></i> Settings</li>
+                        <li><i class="fas fa-comment"></i> Feedback</li>
+                        <li><i class="fas fa-question-circle"></i> Help</li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h4>Upgrade Pro</h4>
+                <p>Get the benefits of an upgraded account</p>
+                <button class="upgrade-btn">Upgrade $30</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Consumer Analytics</h1>
+                <div class="header-right">
+                    <div class="date">Friday, December 15th 2023</div>
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="notification-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/32" alt="User">
+                        <div class="user-info">
+                            <div class="user-name">Fierra Alexandra</div>
+                            <div class="user-role">Admin store</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Consumer Content -->
+            <div class="dashboard-content">
+                <!-- Consumer Stats -->
+                <div class="kpi-row">
+                    <div class="kpi-card sales">
+                        <div class="kpi-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Customers</h3>
+                            <div class="kpi-value">89,432</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +8.1% <span>vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card orders">
+                        <div class="kpi-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Active Shoppers</h3>
+                            <div class="kpi-value">67,891</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +12.3% <span>vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card visitors">
+                        <div class="kpi-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>New Customers</h3>
+                            <div class="kpi-value">12,547</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +15.7% <span>this month</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card products-sold">
+                        <div class="kpi-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Avg. Order Value</h3>
+                            <div class="kpi-value">$127.43</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +5.2% <span>vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Consumer Analytics Charts -->
+                <div class="charts-row">
+                    <!-- Customer Acquisition -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Customer Acquisition</h3>
+                            <p>New customer registrations over time</p>
+                            <select class="chart-filter">
+                                <option>6 Months</option>
+                                <option>12 Months</option>
+                                <option>24 Months</option>
+                            </select>
+                        </div>
+                        <div class="acquisition-chart">
+                            <div class="chart-bars">
+                                <div class="bar-group">
+                                    <div class="bar acquisition" style="height: 35%"></div>
+                                    <span class="month">Jul</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar acquisition" style="height: 42%"></div>
+                                    <span class="month">Aug</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar acquisition" style="height: 38%"></div>
+                                    <span class="month">Sep</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar acquisition" style="height: 55%"></div>
+                                    <span class="month">Oct</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar acquisition" style="height: 48%"></div>
+                                    <span class="month">Nov</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar acquisition" style="height: 67%"></div>
+                                    <span class="month">Dec</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Customer Segments -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Customer Segments</h3>
+                            <p>Distribution by purchase frequency</p>
+                        </div>
+                        <div class="segments-container">
+                            <div class="segment-item">
+                                <div class="segment-ring">
+                                    <div class="segment-fill" style="--percentage: 75%"></div>
+                                </div>
+                                <div class="segment-info">
+                                    <div class="segment-name">Regular Customers</div>
+                                    <div class="segment-count">67,074</div>
+                                    <div class="segment-perc">75%</div>
+                                </div>
+                            </div>
+                            <div class="segment-item">
+                                <div class="segment-ring">
+                                    <div class="segment-fill" style="--percentage: 18%"></div>
+                                </div>
+                                <div class="segment-info">
+                                    <div class="segment-name">VIP Customers</div>
+                                    <div class="segment-count">16,098</div>
+                                    <div class="segment-perc">18%</div>
+                                </div>
+                            </div>
+                            <div class="segment-item">
+                                <div class="segment-ring">
+                                    <div class="segment-fill" style="--percentage: 7%"></div>
+                                </div>
+                                <div class="segment-info">
+                                    <div class="segment-name">New Customers</div>
+                                    <div class="segment-count">6,260</div>
+                                    <div class="segment-perc">7%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Customers Table -->
+                <div class="customers-table-card">
+                    <div class="chart-header">
+                        <h3>Top Customers</h3>
+                        <p>Highest value customers this month</p>
+                    </div>
+                    <div class="table-container">
+                        <table class="customers-table">
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Email</th>
+                                    <th>Total Orders</th>
+                                    <th>Total Spent</th>
+                                    <th>Last Purchase</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="customer-info">
+                                            <img src="https://via.placeholder.com/32" alt="John Smith">
+                                            <div>
+                                                <div class="customer-name">John Smith</div>
+                                                <div class="customer-id">ID: #CUST-15432</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>john.smith@email.com</td>
+                                    <td>47</td>
+                                    <td>$12,847</td>
+                                    <td>2023-12-14</td>
+                                    <td><span class="status vip">VIP</span></td>
+                                    <td>
+                                        <button class="btn-view">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-info">
+                                            <img src="https://via.placeholder.com/32" alt="Sarah Johnson">
+                                            <div>
+                                                <div class="customer-name">Sarah Johnson</div>
+                                                <div class="customer-id">ID: #CUST-15431</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>sarah.johnson@email.com</td>
+                                    <td>34</td>
+                                    <td>$8,923</td>
+                                    <td>2023-12-13</td>
+                                    <td><span class="status vip">VIP</span></td>
+                                    <td>
+                                        <button class="btn-view">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-info">
+                                            <img src="https://via.placeholder.com/32" alt="Mike Davis">
+                                            <div>
+                                                <div class="customer-name">Mike Davis</div>
+                                                <div class="customer-id">ID: #CUST-15430</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>mike.davis@email.com</td>
+                                    <td>28</td>
+                                    <td>$6,741</td>
+                                    <td>2023-12-12</td>
+                                    <td><span class="status regular">Regular</span></td>
+                                    <td>
+                                        <button class="btn-view">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-info">
+                                            <img src="https://via.placeholder.com/32" alt="Emily Wilson">
+                                            <div>
+                                                <div class="customer-name">Emily Wilson</div>
+                                                <div class="customer-id">ID: #CUST-15429</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>emily.wilson@email.com</td>
+                                    <td>19</td>
+                                    <td>$4,567</td>
+                                    <td>2023-12-11</td>
+                                    <td><span class="status regular">Regular</span></td>
+                                    <td>
+                                        <button class="btn-view">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="customer-info">
+                                            <img src="https://via.placeholder.com/32" alt="David Brown">
+                                            <div>
+                                                <div class="customer-name">David Brown</div>
+                                                <div class="customer-id">ID: #CUST-15428</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>david.brown@email.com</td>
+                                    <td>15</td>
+                                    <td>$3,234</td>
+                                    <td>2023-12-10</td>
+                                    <td><span class="status new">New</span></td>
+                                    <td>
+                                        <button class="btn-view">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Customer Lifetime Value -->
+                <div class="growth-row">
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Customer Lifetime Value</h3>
+                            <p>Average customer value over time</p>
+                        </div>
+                        <div class="clv-chart">
+                            <div class="clv-metrics">
+                                <div class="clv-metric">
+                                    <div class="clv-value">$1,247</div>
+                                    <div class="clv-label">Average CLV</div>
+                                </div>
+                                <div class="clv-metric">
+                                    <div class="clv-value">$89,432</div>
+                                    <div class="clv-label">Total CLV</div>
+                                </div>
+                                <div class="clv-metric">
+                                    <div class="clv-value">2.4 years</div>
+                                    <div class="clv-label">Avg. Lifespan</div>
+                                </div>
+                            </div>
+                            <div class="clv-breakdown">
+                                <div class="clv-item">
+                                    <div class="clv-range">0-6 months</div>
+                                    <div class="clv-bar" style="width: 45%"></div>
+                                    <div class="clv-amount">$234</div>
+                                </div>
+                                <div class="clv-item">
+                                    <div class="clv-range">6-12 months</div>
+                                    <div class="clv-bar" style="width: 68%"></div>
+                                    <div class="clv-amount">$567</div>
+                                </div>
+                                <div class="clv-item">
+                                    <div class="clv-range">1-2 years</div>
+                                    <div class="clv-bar" style="width: 82%"></div>
+                                    <div class="clv-amount">$891</div>
+                                </div>
+                                <div class="clv-item">
+                                    <div class="clv-range">2+ years</div>
+                                    <div class="clv-bar" style="width: 95%"></div>
+                                    <div class="clv-amount">$1,247</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

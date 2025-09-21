@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - DealDeck</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>DealDeck</span>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <h3>MENU</h3>
+                    <ul>
+                        <li><i class="fas fa-tachometer-alt"></i> Dashboard</li>
+                        <li><i class="fas fa-chart-bar"></i> Report</li>
+                        <li><i class="fas fa-box"></i> Products</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>FINANCIAL</h3>
+                    <ul>
+                        <li><i class="fas fa-users"></i> Consumer</li>
+                        <li><i class="fas fa-exchange-alt"></i> Transactions</li>
+                        <li><i class="fas fa-file-invoice"></i> Invoices</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>TOOLS</h3>
+                    <ul>
+                        <li><i class="fas fa-cog"></i> Settings</li>
+                        <li class="active"><i class="fas fa-comment"></i> Feedback</li>
+                        <li><i class="fas fa-question-circle"></i> Help</li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h4>Upgrade Pro</h4>
+                <p>Get the benefits of an upgraded account</p>
+                <button class="upgrade-btn">Upgrade $30</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Feedback & Support</h1>
+                <div class="header-right">
+                    <div class="date">Friday, December 15th 2023</div>
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="notification-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/32" alt="User">
+                        <div class="user-info">
+                            <div class="user-name">Fierra Alexandra</div>
+                            <div class="user-role">Admin store</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Feedback Content -->
+            <div class="dashboard-content">
+                <!-- Quick Actions -->
+                <div class="feedback-actions">
+                    <button class="btn-primary">
+                        <i class="fas fa-plus"></i> Submit New Feedback
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-question-circle"></i> Request Feature
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-bug"></i> Report Bug
+                    </button>
+                </div>
+
+                <!-- Feedback Stats -->
+                <div class="kpi-row">
+                    <div class="kpi-card sales">
+                        <div class="kpi-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Feedback</h3>
+                            <div class="kpi-value">1,247</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +23 <span>this month</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card orders">
+                        <div class="kpi-icon">
+                            <i class="fas fa-thumbs-up"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Positive Reviews</h3>
+                            <div class="kpi-value">89%</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +2% <span>vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card visitors">
+                        <div class="kpi-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Avg. Response Time</h3>
+                            <div class="kpi-value">2.4h</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-down"></i>
+                                -0.3h <span>improvement</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card products-sold">
+                        <div class="kpi-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Resolved Issues</h3>
+                            <div class="kpi-value">94%</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +5% <span>vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feedback Categories -->
+                <div class="charts-row">
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Feedback Categories</h3>
+                            <p>Distribution by feedback type</p>
+                        </div>
+                        <div class="feedback-categories">
+                            <div class="category-item">
+                                <div class="category-icon feature">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <div class="category-info">
+                                    <div class="category-name">Feature Requests</div>
+                                    <div class="category-count">456 items</div>
+                                </div>
+                                <div class="category-perc">36.6%</div>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon bug">
+                                    <i class="fas fa-bug"></i>
+                                </div>
+                                <div class="category-info">
+                                    <div class="category-name">Bug Reports</div>
+                                    <div class="category-count">324 items</div>
+                                </div>
+                                <div class="category-perc">26.0%</div>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon improvement">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="category-info">
+                                    <div class="category-name">Improvements</div>
+                                    <div class="category-count">278 items</div>
+                                </div>
+                                <div class="category-perc">22.3%</div>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon other">
+                                    <i class="fas fa-question-circle"></i>
+                                </div>
+                                <div class="category-info">
+                                    <div class="category-name">General Feedback</div>
+                                    <div class="category-count">189 items</div>
+                                </div>
+                                <div class="category-perc">15.1%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Satisfaction Trend -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Satisfaction Trend</h3>
+                            <p>User satisfaction over time</p>
+                            <select class="chart-filter">
+                                <option>6 Months</option>
+                                <option>12 Months</option>
+                                <option>24 Months</option>
+                            </select>
+                        </div>
+                        <div class="satisfaction-chart">
+                            <div class="chart-bars">
+                                <div class="bar-group">
+                                    <div class="bar satisfaction" style="height: 78%"></div>
+                                    <span class="month">Jul</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar satisfaction" style="height: 82%"></div>
+                                    <span class="month">Aug</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar satisfaction" style="height: 79%"></div>
+                                    <span class="month">Sep</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar satisfaction" style="height: 85%"></div>
+                                    <span class="month">Oct</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar satisfaction" style="height: 87%"></div>
+                                    <span class="month">Nov</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar satisfaction" style="height: 89%"></div>
+                                    <span class="month">Dec</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Feedback -->
+                <div class="feedback-list-card">
+                    <div class="chart-header">
+                        <h3>Recent Feedback</h3>
+                        <p>Latest user feedback and reviews</p>
+                    </div>
+                    <div class="feedback-list">
+                        <div class="feedback-item">
+                            <div class="feedback-header">
+                                <div class="feedback-user">
+                                    <img src="https://via.placeholder.com/32" alt="John Smith">
+                                    <div>
+                                        <div class="user-name">John Smith</div>
+                                        <div class="feedback-date">2 hours ago</div>
+                                    </div>
+                                </div>
+                                <div class="feedback-type feature">Feature Request</div>
+                            </div>
+                            <div class="feedback-content">
+                                <p>It would be great to have a bulk edit feature for products. Currently, I have to edit each product individually which takes a lot of time when managing large inventories.</p>
+                            </div>
+                            <div class="feedback-actions">
+                                <button class="btn-secondary">
+                                    <i class="fas fa-reply"></i> Reply
+                                </button>
+                                <button class="btn-secondary">
+                                    <i class="fas fa-check"></i> Mark as Reviewed
+                                </button>
+                                <div class="feedback-votes">
+                                    <i class="fas fa-thumbs-up"></i>
+                                    <span>12</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feedback-item">
+                            <div class="feedback-header">
+                                <div class="feedback-user">
+                                    <img src="https://via.placeholder.com/32" alt="Sarah Johnson">
+                                    <div>
+                                        <div class="user-name">Sarah Johnson</div>
+                                        <div class="feedback-date">5 hours ago</div>
+                                    </div>
+                                </div>
+                                <div class="feedback-type bug">Bug Report</div>
+                            </div>
+                            <div class="feedback-content">
+                                <p>There's an issue with the invoice PDF generation. When I try to download invoices with special characters in the customer name, the PDF becomes corrupted.</p>
+                            </div>
+                            <div class="feedback-actions">
+                                <button class="btn-secondary">
+                                    <i class="fas fa-reply"></i> Reply
+                                </button>
+                                <button class="btn-secondary">
+                                    <i class="fas fa-check"></i> Mark as Reviewed
+                                </button>
+                                <div class="feedback-votes">
+                                    <i class="fas fa-thumbs-up"></i>
+                                    <span>8</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feedback-item">
+                            <div class="feedback-header">
+                                <div class="feedback-user">
+                                    <img src="https://via.placeholder.com/32" alt="Mike Davis">
+                                    <div>
+                                        <div class="user-name">Mike Davis</div>
+                                        <div class="feedback-date">1 day ago</div>
+                                    </div>
+                                </div>
+                                <div class="feedback-type improvement">Improvement</div>
+                            </div>
+                            <div class="feedback-content">
+                                <p>The dashboard loading time could be improved. It takes about 5-7 seconds to load all the charts and data, especially on slower connections.</p>
+                            </div>
+                            <div class="feedback-actions">
+                                <button class="btn-secondary">
+                                    <i class="fas fa-reply"></i> Reply
+                                </button>
+                                <button class="btn-secondary">
+                                    <i class="fas fa-check"></i> Mark as Reviewed
+                                </button>
+                                <div class="feedback-votes">
+                                    <i class="fas fa-thumbs-up"></i>
+                                    <span>15</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feedback-item">
+                            <div class="feedback-header">
+                                <div class="feedback-user">
+                                    <img src="https://via.placeholder.com/32" alt="Emily Wilson">
+                                    <div>
+                                        <div class="user-name">Emily Wilson</div>
+                                        <div class="feedback-date">2 days ago</div>
+                                    </div>
+                                </div>
+                                <div class="feedback-type feature">Feature Request</div>
+                            </div>
+                            <div class="feedback-content">
+                                <p>Could you add support for multiple currencies in the same invoice? Many of our international customers prefer to see prices in their local currency.</p>
+                            </div>
+                            <div class="feedback-actions">
+                                <button class="btn-secondary">
+                                    <i class="fas fa-reply"></i> Reply
+                                </button>
+                                <button class="btn-secondary">
+                                    <i class="fas fa-check"></i> Mark as Reviewed
+                                </button>
+                                <div class="feedback-votes">
+                                    <i class="fas fa-thumbs-up"></i>
+                                    <span>23</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit Feedback Form -->
+                <div class="feedback-form-card">
+                    <div class="chart-header">
+                        <h3>Submit Your Feedback</h3>
+                        <p>Help us improve DealDeck with your suggestions</p>
+                    </div>
+                    <form class="feedback-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Feedback Type</label>
+                                <select class="form-select">
+                                    <option>Feature Request</option>
+                                    <option>Bug Report</option>
+                                    <option>Improvement</option>
+                                    <option>General Feedback</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Priority</label>
+                                <select class="form-select">
+                                    <option>Low</option>
+                                    <option>Medium</option>
+                                    <option>High</option>
+                                    <option>Critical</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <input type="text" class="form-input" placeholder="Brief description of your feedback">
+                        </div>
+                        <div class="form-group">
+                            <label>Description</label>
+                            <textarea class="form-textarea" rows="5" placeholder="Please provide detailed information about your feedback, including steps to reproduce if it's a bug report..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                I want to be notified about updates on this feedback
+                            </label>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn-secondary">Save as Draft</button>
+                            <button type="submit" class="btn-primary">Submit Feedback</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

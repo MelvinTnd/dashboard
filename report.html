@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Report - DealDeck</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>DealDeck</span>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <h3>MENU</h3>
+                    <ul>
+                        <li><i class="fas fa-tachometer-alt"></i> Dashboard</li>
+                        <li class="active"><i class="fas fa-chart-bar"></i> Report</li>
+                        <li><i class="fas fa-box"></i> Products</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>FINANCIAL</h3>
+                    <ul>
+                        <li><i class="fas fa-users"></i> Consumer</li>
+                        <li><i class="fas fa-exchange-alt"></i> Transactions</li>
+                        <li><i class="fas fa-file-invoice"></i> Invoices</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>TOOLS</h3>
+                    <ul>
+                        <li><i class="fas fa-cog"></i> Settings</li>
+                        <li><i class="fas fa-comment"></i> Feedback</li>
+                        <li><i class="fas fa-question-circle"></i> Help</li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h4>Upgrade Pro</h4>
+                <p>Get the benefits of an upgraded account</p>
+                <button class="upgrade-btn">Upgrade $30</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Sales Report</h1>
+                <div class="header-right">
+                    <div class="date">Friday, December 15th 2023</div>
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="notification-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/32" alt="User">
+                        <div class="user-info">
+                            <div class="user-name">Fierra Alexandra</div>
+                            <div class="user-role">Admin store</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Report Content -->
+            <div class="dashboard-content">
+                <!-- Report Filters -->
+                <div class="report-filters">
+                    <div class="filter-group">
+                        <label>Date Range:</label>
+                        <select class="filter-select">
+                            <option>Last 7 days</option>
+                            <option>Last 30 days</option>
+                            <option>Last 3 months</option>
+                            <option>Last year</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Category:</label>
+                        <select class="filter-select">
+                            <option>All Categories</option>
+                            <option>Electronics</option>
+                            <option>Games</option>
+                            <option>Furniture</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Status:</label>
+                        <select class="filter-select">
+                            <option>All Status</option>
+                            <option>Completed</option>
+                            <option>Pending</option>
+                            <option>Cancelled</option>
+                        </select>
+                    </div>
+                    <button class="export-btn">
+                        <i class="fas fa-download"></i> Export Report
+                    </button>
+                </div>
+
+                <!-- Report Summary Cards -->
+                <div class="kpi-row">
+                    <div class="kpi-card sales">
+                        <div class="kpi-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Revenue</h3>
+                            <div class="kpi-value">$2,847,391</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +18.2% <span>vs last period</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card orders">
+                        <div class="kpi-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Orders</h3>
+                            <div class="kpi-value">156,429</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +12.5% <span>vs last period</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card visitors">
+                        <div class="kpi-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Active Customers</h3>
+                            <div class="kpi-value">89,432</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +8.1% <span>vs last period</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kpi-card products-sold">
+                        <div class="kpi-icon">
+                            <i class="fas fa-percentage"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Conversion Rate</h3>
+                            <div class="kpi-value">3.24%</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +0.8% <span>vs last period</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed Reports -->
+                <div class="charts-row">
+                    <!-- Revenue Trend -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Revenue Trend</h3>
+                            <p>Monthly revenue over the past year</p>
+                            <select class="chart-filter">
+                                <option>12 Months</option>
+                                <option>6 Months</option>
+                                <option>3 Months</option>
+                            </select>
+                        </div>
+                        <div class="revenue-chart">
+                            <div class="chart-bars">
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 45%"></div>
+                                    <span class="month">Jan</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 52%"></div>
+                                    <span class="month">Feb</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 48%"></div>
+                                    <span class="month">Mar</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 61%"></div>
+                                    <span class="month">Apr</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 55%"></div>
+                                    <span class="month">May</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 67%"></div>
+                                    <span class="month">Jun</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 72%"></div>
+                                    <span class="month">Jul</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 69%"></div>
+                                    <span class="month">Aug</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 75%"></div>
+                                    <span class="month">Sep</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 78%"></div>
+                                    <span class="month">Oct</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 82%"></div>
+                                    <span class="month">Nov</span>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar revenue" style="height: 85%"></div>
+                                    <span class="month">Dec</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Top Products -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Top Products</h3>
+                            <p>Best performing products this month</p>
+                        </div>
+                        <div class="top-products">
+                            <div class="product-row">
+                                <div class="rank">1</div>
+                                <div class="product-details">
+                                    <div class="product-name">Wireless Headphones Pro</div>
+                                    <div class="product-category">Electronics</div>
+                                </div>
+                                <div class="product-sales">$45,231</div>
+                                <div class="product-growth positive">+15.3%</div>
+                            </div>
+                            <div class="product-row">
+                                <div class="rank">2</div>
+                                <div class="product-details">
+                                    <div class="product-name">Gaming Console Ultra</div>
+                                    <div class="product-category">Games</div>
+                                </div>
+                                <div class="product-sales">$38,947</div>
+                                <div class="product-growth positive">+12.8%</div>
+                            </div>
+                            <div class="product-row">
+                                <div class="rank">3</div>
+                                <div class="product-details">
+                                    <div class="product-name">Ergonomic Office Chair</div>
+                                    <div class="product-category">Furniture</div>
+                                </div>
+                                <div class="product-sales">$32,156</div>
+                                <div class="product-growth positive">+9.4%</div>
+                            </div>
+                            <div class="product-row">
+                                <div class="rank">4</div>
+                                <div class="product-details">
+                                    <div class="product-name">Smart Fitness Watch</div>
+                                    <div class="product-category">Electronics</div>
+                                </div>
+                                <div class="product-sales">$28,743</div>
+                                <div class="product-growth positive">+18.2%</div>
+                            </div>
+                            <div class="product-row">
+                                <div class="rank">5</div>
+                                <div class="product-details">
+                                    <div class="product-name">Mechanical Keyboard</div>
+                                    <div class="product-category">Electronics</div>
+                                </div>
+                                <div class="product-sales">$24,891</div>
+                                <div class="product-growth positive">+7.1%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Report Table -->
+                <div class="report-table-card">
+                    <div class="chart-header">
+                        <h3>Detailed Sales Report</h3>
+                        <p>Complete breakdown of all transactions</p>
+                    </div>
+                    <div class="table-container">
+                        <table class="report-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Quantity</th>
+                                    <th>Unit Price</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2023-12-15</td>
+                                    <td>#ORD-2023-15432</td>
+                                    <td>John Smith</td>
+                                    <td>Wireless Headphones Pro</td>
+                                    <td>Electronics</td>
+                                    <td>2</td>
+                                    <td>$299.99</td>
+                                    <td>$599.98</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2023-12-15</td>
+                                    <td>#ORD-2023-15431</td>
+                                    <td>Sarah Johnson</td>
+                                    <td>Gaming Console Ultra</td>
+                                    <td>Games</td>
+                                    <td>1</td>
+                                    <td>$499.99</td>
+                                    <td>$499.99</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2023-12-14</td>
+                                    <td>#ORD-2023-15430</td>
+                                    <td>Mike Davis</td>
+                                    <td>Ergonomic Office Chair</td>
+                                    <td>Furniture</td>
+                                    <td>3</td>
+                                    <td>$199.99</td>
+                                    <td>$599.97</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2023-12-14</td>
+                                    <td>#ORD-2023-15429</td>
+                                    <td>Emily Wilson</td>
+                                    <td>Smart Fitness Watch</td>
+                                    <td>Electronics</td>
+                                    <td>1</td>
+                                    <td>$249.99</td>
+                                    <td>$249.99</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2023-12-13</td>
+                                    <td>#ORD-2023-15428</td>
+                                    <td>David Brown</td>
+                                    <td>Mechanical Keyboard</td>
+                                    <td>Electronics</td>
+                                    <td>2</td>
+                                    <td>$149.99</td>
+                                    <td>$299.98</td>
+                                    <td><span class="status cancelled">Cancelled</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

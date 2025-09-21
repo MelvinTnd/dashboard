@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - DealDeck</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>DealDeck</span>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <h3>MENU</h3>
+                    <ul>
+                        <li><i class="fas fa-tachometer-alt"></i> Dashboard</li>
+                        <li><i class="fas fa-chart-bar"></i> Report</li>
+                        <li><i class="fas fa-box"></i> Products</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>FINANCIAL</h3>
+                    <ul>
+                        <li><i class="fas fa-users"></i> Consumer</li>
+                        <li><i class="fas fa-exchange-alt"></i> Transactions</li>
+                        <li><i class="fas fa-file-invoice"></i> Invoices</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>TOOLS</h3>
+                    <ul>
+                        <li class="active"><i class="fas fa-cog"></i> Settings</li>
+                        <li><i class="fas fa-comment"></i> Feedback</li>
+                        <li><i class="fas fa-question-circle"></i> Help</li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h4>Upgrade Pro</h4>
+                <p>Get the benefits of an upgraded account</p>
+                <button class="upgrade-btn">Upgrade $30</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Settings</h1>
+                <div class="header-right">
+                    <div class="date">Friday, December 15th 2023</div>
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="notification-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/32" alt="User">
+                        <div class="user-info">
+                            <div class="user-name">Fierra Alexandra</div>
+                            <div class="user-role">Admin store</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Settings Content -->
+            <div class="dashboard-content">
+                <!-- Settings Navigation -->
+                <div class="settings-nav">
+                    <button class="settings-tab active" data-tab="general">
+                        <i class="fas fa-cog"></i> General
+                    </button>
+                    <button class="settings-tab" data-tab="notifications">
+                        <i class="fas fa-bell"></i> Notifications
+                    </button>
+                    <button class="settings-tab" data-tab="security">
+                        <i class="fas fa-shield-alt"></i> Security
+                    </button>
+                    <button class="settings-tab" data-tab="billing">
+                        <i class="fas fa-credit-card"></i> Billing
+                    </button>
+                    <button class="settings-tab" data-tab="integrations">
+                        <i class="fas fa-plug"></i> Integrations
+                    </button>
+                </div>
+
+                <!-- General Settings -->
+                <div class="settings-content active" id="general">
+                    <div class="settings-section">
+                        <h3>Company Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Company Name</label>
+                                <input type="text" value="DealDeck Inc." class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Business Email</label>
+                                <input type="email" value="admin@dealdeck.com" class="form-input">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" value="+1 (555) 123-4567" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Website</label>
+                                <input type="url" value="https://dealdeck.com" class="form-input">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Business Address</label>
+                            <textarea class="form-textarea" rows="3">123 Business Street, Suite 100
+New York, NY 10001
+United States</textarea>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Application Preferences</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Language</label>
+                                <select class="form-select">
+                                    <option selected>English (US)</option>
+                                    <option>English (UK)</option>
+                                    <option>Spanish</option>
+                                    <option>French</option>
+                                    <option>German</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Timezone</label>
+                                <select class="form-select">
+                                    <option selected>UTC-5 (Eastern Time)</option>
+                                    <option>UTC-8 (Pacific Time)</option>
+                                    <option>UTC+0 (GMT)</option>
+                                    <option>UTC+1 (Central European Time)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Currency</label>
+                                <select class="form-select">
+                                    <option selected>USD ($)</option>
+                                    <option>EUR (€)</option>
+                                    <option>GBP (£)</option>
+                                    <option>JPY (¥)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Date Format</label>
+                                <select class="form-select">
+                                    <option selected>MM/DD/YYYY</option>
+                                    <option>DD/MM/YYYY</option>
+                                    <option>YYYY-MM-DD</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Enable dark mode
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Show desktop notifications
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Data & Privacy</h3>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Allow analytics tracking
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Enable data export
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <button class="btn-secondary">
+                                <i class="fas fa-download"></i> Export All Data
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notifications Settings -->
+                <div class="settings-content" id="notifications">
+                    <div class="settings-section">
+                        <h3>Email Notifications</h3>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                New order notifications
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Payment confirmations
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Weekly sales reports
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Low stock alerts
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Push Notifications</h3>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Browser notifications
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Mobile app notifications
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Notification Schedule</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Quiet Hours Start</label>
+                                <input type="time" value="22:00" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label>Quiet Hours End</label>
+                                <input type="time" value="08:00" class="form-input">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Settings -->
+                <div class="settings-content" id="security">
+                    <div class="settings-section">
+                        <h3>Password & Authentication</h3>
+                        <div class="form-group">
+                            <button class="btn-secondary">
+                                <i class="fas fa-key"></i> Change Password
+                            </button>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Enable two-factor authentication
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Login notifications
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Active Sessions</h3>
+                        <div class="session-item">
+                            <div class="session-info">
+                                <div class="session-device">Current Session</div>
+                                <div class="session-details">Chrome on Windows • New York, NY</div>
+                                <div class="session-time">Active now</div>
+                            </div>
+                            <div class="session-action">
+                                <span class="session-current">Current</span>
+                            </div>
+                        </div>
+                        <div class="session-item">
+                            <div class="session-info">
+                                <div class="session-device">Mobile Device</div>
+                                <div class="session-details">Safari on iPhone • New York, NY</div>
+                                <div class="session-time">2 hours ago</div>
+                            </div>
+                            <div class="session-action">
+                                <button class="btn-danger">Revoke</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>API Keys</h3>
+                        <div class="form-group">
+                            <button class="btn-secondary">
+                                <i class="fas fa-plus"></i> Generate New API Key
+                            </button>
+                        </div>
+                        <div class="api-key-item">
+                            <div class="key-info">
+                                <div class="key-name">Production API Key</div>
+                                <div class="key-value">pk_live_••••••••••••••••</div>
+                                <div class="key-created">Created: Dec 1, 2023</div>
+                            </div>
+                            <div class="key-actions">
+                                <button class="btn-secondary">Regenerate</button>
+                                <button class="btn-danger">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Billing Settings -->
+                <div class="settings-content" id="billing">
+                    <div class="settings-section">
+                        <h3>Current Plan</h3>
+                        <div class="plan-card">
+                            <div class="plan-info">
+                                <div class="plan-name">Professional Plan</div>
+                                <div class="plan-price">$30/month</div>
+                                <div class="plan-features">
+                                    <span>✓ Unlimited invoices</span>
+                                    <span>✓ Advanced analytics</span>
+                                    <span>✓ Priority support</span>
+                                </div>
+                            </div>
+                            <div class="plan-actions">
+                                <button class="btn-primary">Upgrade Plan</button>
+                                <button class="btn-secondary">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Payment Method</h3>
+                        <div class="payment-method-card">
+                            <div class="payment-info">
+                                <i class="fas fa-credit-card"></i>
+                                <div>
+                                    <div class="card-number">•••• •••• •••• 4242</div>
+                                    <div class="card-expiry">Expires 12/26</div>
+                                </div>
+                            </div>
+                            <div class="payment-actions">
+                                <button class="btn-secondary">Update</button>
+                                <button class="btn-danger">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Billing History</h3>
+                        <div class="billing-table">
+                            <div class="billing-row">
+                                <div class="billing-date">Dec 1, 2023</div>
+                                <div class="billing-description">Professional Plan</div>
+                                <div class="billing-amount">$30.00</div>
+                                <div class="billing-status paid">Paid</div>
+                                <div class="billing-actions">
+                                    <button class="btn-secondary">Download</button>
+                                </div>
+                            </div>
+                            <div class="billing-row">
+                                <div class="billing-date">Nov 1, 2023</div>
+                                <div class="billing-description">Professional Plan</div>
+                                <div class="billing-amount">$30.00</div>
+                                <div class="billing-status paid">Paid</div>
+                                <div class="billing-actions">
+                                    <button class="btn-secondary">Download</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Integrations Settings -->
+                <div class="settings-content" id="integrations">
+                    <div class="settings-section">
+                        <h3>Connected Apps</h3>
+                        <div class="integration-item">
+                            <div class="integration-icon">
+                                <i class="fab fa-stripe"></i>
+                            </div>
+                            <div class="integration-info">
+                                <div class="integration-name">Stripe</div>
+                                <div class="integration-desc">Payment processing</div>
+                            </div>
+                            <div class="integration-status connected">Connected</div>
+                            <div class="integration-actions">
+                                <button class="btn-secondary">Configure</button>
+                                <button class="btn-danger">Disconnect</button>
+                            </div>
+                        </div>
+                        <div class="integration-item">
+                            <div class="integration-icon">
+                                <i class="fab fa-shopify"></i>
+                            </div>
+                            <div class="integration-info">
+                                <div class="integration-name">Shopify</div>
+                                <div class="integration-desc">E-commerce platform</div>
+                            </div>
+                            <div class="integration-status connected">Connected</div>
+                            <div class="integration-actions">
+                                <button class="btn-secondary">Configure</button>
+                                <button class="btn-danger">Disconnect</button>
+                            </div>
+                        </div>
+                        <div class="integration-item">
+                            <div class="integration-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="integration-info">
+                                <div class="integration-name">Mailchimp</div>
+                                <div class="integration-desc">Email marketing</div>
+                            </div>
+                            <div class="integration-status disconnected">Disconnected</div>
+                            <div class="integration-actions">
+                                <button class="btn-primary">Connect</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Available Integrations</h3>
+                        <div class="integration-grid">
+                            <div class="integration-card">
+                                <div class="integration-icon">
+                                    <i class="fab fa-google"></i>
+                                </div>
+                                <div class="integration-name">Google Analytics</div>
+                                <div class="integration-desc">Website analytics</div>
+                                <button class="btn-primary">Connect</button>
+                            </div>
+                            <div class="integration-card">
+                                <div class="integration-icon">
+                                    <i class="fab fa-facebook"></i>
+                                </div>
+                                <div class="integration-name">Facebook Pixel</div>
+                                <div class="integration-desc">Social media tracking</div>
+                                <button class="btn-primary">Connect</button>
+                            </div>
+                            <div class="integration-card">
+                                <div class="integration-icon">
+                                    <i class="fab fa-slack"></i>
+                                </div>
+                                <div class="integration-name">Slack</div>
+                                <div class="integration-desc">Team notifications</div>
+                                <button class="btn-primary">Connect</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Save Button -->
+                <div class="settings-footer">
+                    <button class="btn-secondary">Reset to Defaults</button>
+                    <button class="btn-primary">Save Changes</button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

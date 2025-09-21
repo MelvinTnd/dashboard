@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Dashboard - DealDeck</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>DealDeck</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <h3>MENU</h3>
+                    <ul>
+                        <li class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</li>
+                        <li><i class="fas fa-chart-bar"></i> Report</li>
+                        <li><i class="fas fa-box"></i> Products</li>
+                    </ul>
+                </div>
+                
+                <div class="nav-section">
+                    <h3>FINANCIAL</h3>
+                    <ul>
+                        <li><i class="fas fa-users"></i> Consumer</li>
+                        <li><i class="fas fa-exchange-alt"></i> Transactions</li>
+                        <li><i class="fas fa-file-invoice"></i> Invoices</li>
+                    </ul>
+                </div>
+                
+                <div class="nav-section">
+                    <h3>TOOLS</h3>
+                    <ul>
+                        <li><i class="fas fa-cog"></i> Settings</li>
+                        <li><i class="fas fa-comment"></i> Feedback</li>
+                        <li><i class="fas fa-question-circle"></i> Help</li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h4>Upgrade Pro</h4>
+                <p>Get the benefits of an upgraded account</p>
+                <button class="upgrade-btn">Upgrade $30</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h1>Sales Report</h1>
+                <div class="header-right">
+                    <div class="date">Friday, December 15th 2023</div>
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="notification-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/32" alt="User">
+                        <div class="user-info">
+                            <div class="user-name">Fierra Alexandra</div>
+                            <div class="user-role">Admin store</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- KPI Cards Row 1 -->
+                <div class="kpi-row">
+                    <div class="kpi-card sales">
+                        <div class="kpi-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Sales</h3>
+                            <div class="kpi-value">$612,917</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +2.0% <span>Products vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="kpi-card orders">
+                        <div class="kpi-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Orders</h3>
+                            <div class="kpi-value">34,760</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +12.5% <span>Orders vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="kpi-card visitors">
+                        <div class="kpi-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Visitor</h3>
+                            <div class="kpi-value">14,987</div>
+                            <div class="kpi-change negative">
+                                <i class="fas fa-arrow-down"></i>
+                                -2.0% <span>Users vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="kpi-card products-sold">
+                        <div class="kpi-icon">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <div class="kpi-content">
+                            <h3>Total Sold Products</h3>
+                            <div class="kpi-value">12,987</div>
+                            <div class="kpi-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                +1.2% <span>Products vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Row -->
+                <div class="charts-row">
+                    <!-- Customer Habits Chart -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Customer Habits</h3>
+                            <p>Track your customer habits</p>
+                            <select class="chart-filter">
+                                <option>This year</option>
+                                <option>Last year</option>
+                                <option>Last 3 years</option>
+                            </select>
+                        </div>
+                        <div class="chart-content">
+                            <div class="habits-legend">
+                                <div class="legend-item">
+                                    <span class="legend-color seen"></span>
+                                    <span>Seen product</span>
+                                    <span class="legend-value">43,757</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color sales"></span>
+                                    <span>Sales</span>
+                                    <span class="legend-value">36,784</span>
+                                </div>
+                            </div>
+                            <div class="bar-chart">
+                                <div class="chart-bars">
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 60%"></div>
+                                        <div class="bar sales" style="height: 45%"></div>
+                                        <span class="month">Jan</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 75%"></div>
+                                        <div class="bar sales" style="height: 60%"></div>
+                                        <span class="month">Feb</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 55%"></div>
+                                        <div class="bar sales" style="height: 40%"></div>
+                                        <span class="month">Mar</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 80%"></div>
+                                        <div class="bar sales" style="height: 70%"></div>
+                                        <span class="month">Apr</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 65%"></div>
+                                        <div class="bar sales" style="height: 55%"></div>
+                                        <span class="month">May</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 90%"></div>
+                                        <div class="bar sales" style="height: 75%"></div>
+                                        <span class="month">Jun</span>
+                                    </div>
+                                    <div class="bar-group">
+                                        <div class="bar seen" style="height: 70%"></div>
+                                        <div class="bar sales" style="height: 50%"></div>
+                                        <span class="month">Jul</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Statistics -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Product Statistic</h3>
+                            <p>Track your product sales</p>
+                            <select class="chart-filter">
+                                <option>Today</option>
+                                <option>This week</option>
+                                <option>This month</option>
+                            </select>
+                        </div>
+                        <div class="product-stats">
+                            <div class="donut-chart-container">
+                                <div class="donut-chart">
+                                    <div class="donut-segment segment-1"></div>
+                                    <div class="donut-segment segment-2"></div>
+                                    <div class="donut-segment segment-3"></div>
+                                </div>
+                                <div class="donut-center">
+                                    <div class="donut-value">9,829</div>
+                                    <div class="donut-label">Products Sales</div>
+                                    <div class="donut-change positive">+3.3%</div>
+                                </div>
+                            </div>
+                            <div class="product-list">
+                                <div class="product-item">
+                                    <div class="product-icon electronic">
+                                        <i class="fas fa-laptop"></i>
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-name">Electronic</div>
+                                    </div>
+                                    <div class="product-value">
+                                        <div class="value">2,487</div>
+                                        <div class="change positive">+1.8%</div>
+                                    </div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-icon games">
+                                        <i class="fas fa-gamepad"></i>
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-name">Games</div>
+                                    </div>
+                                    <div class="product-value">
+                                        <div class="value">1,882</div>
+                                        <div class="change positive">+1.2%</div>
+                                    </div>
+                                </div>
+                                <div class="product-item">
+                                    <div class="product-icon furniture">
+                                        <i class="fas fa-couch"></i>
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-name">Furniture</div>
+                                    </div>
+                                    <div class="product-value">
+                                        <div class="value">1,463</div>
+                                        <div class="change positive">+1.0%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Growth Row -->
+                <div class="growth-row">
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <h3>Customer Growth</h3>
+                            <p>Track customer by location</p>
+                            <select class="chart-filter">
+                                <option>Today</option>
+                                <option>This week</option>
+                                <option>This month</option>
+                            </select>
+                        </div>
+                        <div class="customer-growth">
+                            <div class="globe-container">
+                                <div class="globe">
+                                    <div class="country-marker usa">
+                                        <span class="country-name">United States</span>
+                                        <span class="country-value">2,287</span>
+                                    </div>
+                                    <div class="country-marker germany">
+                                        <span class="country-name">Germany</span>
+                                        <span class="country-value">2,417</span>
+                                    </div>
+                                    <div class="country-marker australia">
+                                        <span class="country-name">Australia</span>
+                                        <span class="country-value">2,281</span>
+                                    </div>
+                                    <div class="country-marker france">
+                                        <span class="country-name">France</span>
+                                        <span class="country-value">812</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
